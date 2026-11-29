@@ -125,6 +125,8 @@ The [Ashes Reborn plugin](plugins/ashes_reborn/README.md) supports **Ashes** and
 
 The [Bushiroad plugin](plugins/bushiroad/README.md) supports **Bushiroad Deck Log** format for Cardfight Vanguard, Shadowverse: Evolve, Weiss Schwarz, Godzilla Card Game, and hololive.
 
+The [Cyberpunk TCG plugin](plugins/cyberpunk/README.md) reads plain-text decklists, including **Text List** and **Melee** exports from the official deck builder.
+
 The [Digimon plugin](plugins/digimon/README.md) supports **Digimoncard.app**, **Digimoncard.dev**, **Digimoncard.io**, **DigimonMeta**, **Tabletop Simulator**, and **Untap** formats.
 
 The [Echoes of Astra plugin](plugins/echoes_of_astra/README.md) supports **AstraBuilder** format.

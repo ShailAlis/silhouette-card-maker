@@ -15,6 +15,7 @@ The following plugins are currently available:
 * [Arkham Horror: The Card Game](arkham_horror_lcg)
 * [Ashes Reborn](ashes_reborn)
 * [Bushiroad](bushiroad)
+* [Cyberpunk TCG](cyberpunk)
 * [Digimon](digimon)
 * [Echoes of Astra](echoes_of_astra)
 * [Elestrals](elestrals)

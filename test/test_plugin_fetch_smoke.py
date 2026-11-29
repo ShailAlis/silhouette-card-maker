@@ -19,6 +19,7 @@ PLUGINS = [
     ('arkham_horror_lcg', 'plugins.arkham_horror_lcg.fetch', ['arkhamdb_json']),
     ('ashes_reborn', 'plugins.ashes_reborn.fetch', ['ashes']),
     ('bushiroad', 'plugins.bushiroad.fetch', ['bushiroad']),
+    ('cyberpunk', 'plugins.cyberpunk.fetch', ['text']),
     ('digimon', 'plugins.digimon.fetch', ['digimon']),
     ('echoes_of_astra', 'plugins.echoes_of_astra.fetch', ['astra_url']),
     ('elestrals', 'plugins.elestrals.fetch', ['elestrals']),
